@@ -1,0 +1,7 @@
+C:\Users\iveth\OneDrive\Escritorio\TAREAS\SEGUNDO CICLO\FUNDAMENTOS DE ALGORITMOS\TAREA-S6\Ejer01\Ejer01\bin\Debug\Ejer01.exe.config
+C:\Users\iveth\OneDrive\Escritorio\TAREAS\SEGUNDO CICLO\FUNDAMENTOS DE ALGORITMOS\TAREA-S6\Ejer01\Ejer01\bin\Debug\Ejer01.exe
+C:\Users\iveth\OneDrive\Escritorio\TAREAS\SEGUNDO CICLO\FUNDAMENTOS DE ALGORITMOS\TAREA-S6\Ejer01\Ejer01\bin\Debug\Ejer01.pdb
+C:\Users\iveth\OneDrive\Escritorio\TAREAS\SEGUNDO CICLO\FUNDAMENTOS DE ALGORITMOS\TAREA-S6\Ejer01\Ejer01\obj\Debug\Ejer01.csproj.AssemblyReference.cache
+C:\Users\iveth\OneDrive\Escritorio\TAREAS\SEGUNDO CICLO\FUNDAMENTOS DE ALGORITMOS\TAREA-S6\Ejer01\Ejer01\obj\Debug\Ejer01.csproj.CoreCompileInputs.cache
+C:\Users\iveth\OneDrive\Escritorio\TAREAS\SEGUNDO CICLO\FUNDAMENTOS DE ALGORITMOS\TAREA-S6\Ejer01\Ejer01\obj\Debug\Ejer01.exe
+C:\Users\iveth\OneDrive\Escritorio\TAREAS\SEGUNDO CICLO\FUNDAMENTOS DE ALGORITMOS\TAREA-S6\Ejer01\Ejer01\obj\Debug\Ejer01.pdb

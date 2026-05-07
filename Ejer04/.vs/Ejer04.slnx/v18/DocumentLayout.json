@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\iveth\\OneDrive\\Escritorio\\TAREAS\\SEGUNDO CICLO\\FUNDAMENTOS DE ALGORITMOS\\TAREA-S6\\Ejer04\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{24EE68D1-3D35-43A7-8128-9ED0E828E28B}|Ejer04\\Ejer04.csproj|c:\\users\\iveth\\onedrive\\escritorio\\tareas\\segundo ciclo\\fundamentos de algoritmos\\tarea-s6\\ejer04\\ejer04\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24EE68D1-3D35-43A7-8128-9ED0E828E28B}|Ejer04\\Ejer04.csproj|solutionrelative:ejer04\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\iveth\\OneDrive\\Escritorio\\TAREAS\\SEGUNDO CICLO\\FUNDAMENTOS DE ALGORITMOS\\TAREA-S6\\Ejer04\\Ejer04\\Program.cs",
+              "RelativeDocumentMoniker": "Ejer04\\Program.cs",
+              "ToolTip": "C:\\Users\\iveth\\OneDrive\\Escritorio\\TAREAS\\SEGUNDO CICLO\\FUNDAMENTOS DE ALGORITMOS\\TAREA-S6\\Ejer04\\Ejer04\\Program.cs",
+              "RelativeToolTip": "Ejer04\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAywCsAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T02:40:03.525Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
